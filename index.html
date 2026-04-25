@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DollarGreenAudit | Professional Biznes Tahlil</title>
+    <meta name="description" content="Biznesingizni audit qiling, moliyaviy maqsadlaringizga erishish uchun kerakli byudjet va lidlarni hisoblang.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root-container" class="app-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="logo">
+                <i data-lucide="dollar-sign" class="logo-icon"></i>
+                <span>DollarGreen<span>Audit</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#audit" class="active">Bosh sahifa</a>
+                <a href="#services">Xizmatlar</a>
+            </nav>
+        </header>
+
+        <main id="main-content" class="content-wrapper">
+            <!-- Hero / Intro Section -->
+            <section id="intro-screen" class="screen active">
+                <div class="hero-content">
+                    <h1 class="gradient-text">Biznesingizni Professional Audit Qiling</h1>
+                    <p>Marketing strategiyangizni tahlil qiling, xavflarni aniqlang va real moliyaviy maqsadlarga erishish uchun aniq reja oling.</p>
+                    <button id="start-audit-btn" class="btn btn-primary btn-lg">
+                        Auditni Boshlash
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                </div>
+                <div class="hero-image-placeholder"></div>
+            </section>
+
+            <!-- Ad Sidebar Space -->
+            <aside class="ad-marketplace">
+                <div class="ad-header">
+                    <h3>Hamkorlarimiz</h3>
+                    <span class="ad-label">AD</span>
+                </div>
+                <div class="ad-container">
+                    <div class="ad-card glass">
+                        <div class="ad-badge">Hamkor</div>
+                        <h4>TopMarketing</h4>
+                        <p>Lidlar oqimini ta'minlovchi professional agentlik.</p>
+                        <a href="#" class="ad-link">Bog'lanish <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                    <div class="ad-card glass">
+                        <h4>Expert CRM</h4>
+                        <p>Kompaniyangiz uchun avtomatlashtirilgan tizimlar.</p>
+                        <a href="#" class="ad-link">Batafsil <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                    <div class="ad-card glass ad-placeholder">
+                        <p>Reklama joylashtirish</p>
+                        <button class="btn btn-outline btn-sm">Aloqa</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Audit Form Section (Modal Overlay) -->
+        <section id="form-screen" class="screen modal-style">
+            <div class="step-container glass">
+                <div class="progress-bar-wrapper">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="step-counter">1 / 9</span>
+                </div>
+
+                <div id="steps-wrapper">
+                    <div class="step active" data-step="1">
+                        <h2>1-savol: Siz biznes egasimisiz?</h2>
+                        <div class="options">
+                            <button class="option-btn" data-value="ha">✅ Ha</button>
+                            <button class="option-btn" data-value="yoq">❌ Yo'q</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <h2>2-savol: Sizda CRM tizimi mavjudmi?</h2>
+                        <div class="options">
+                            <button class="option-btn" data-value="ha">✅ Ha, bor</button>
+                            <button class="option-btn" data-value="yoq">❌ Yo'q</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <h2>3-savol: Alohida sotuv bo'limi (Menejerlar) bormi?</h2>
+                        <div class="options">
+                            <button class="option-btn" data-value="ha">✅ Ha, bor</button>
+                            <button class="option-btn" data-value="yoq">❌ Yo'q, o'zim sotaman</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="4">
+                        <h2>4-savol: Ijtimoiy tarmoqlaringiz holati? (Upakovka)</h2>
+                        <div class="options">
+                            <button class="option-btn" data-value="zor">✅ Zo'r holatda</button>
+                            <button class="option-btn" data-value="orta">⚠️ O'rtacha</button>
+                            <button class="option-btn" data-value="yomon">❌ Yomon / Yo'q</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="5">
+                        <h2>5-savol: Biznesingiz qaysi sohada?</h2>
+                        <div class="input-group">
+                            <input type="text" id="business-niche" placeholder="Masalan: Ta'lim, Tibbiyot, Retail...">
+                            <button class="btn btn-primary next-step">Keyingisi</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="6">
+                        <h2>6-savol: Asosiy reklama platformangiz?</h2>
+                        <div class="options grid">
+                            <button class="option-btn" data-value="instagram">Instagram</button>
+                            <button class="option-btn" data-value="facebook">Facebook</button>
+                            <button class="option-btn" data-value="google">Google</button>
+                            <button class="option-btn" data-value="telegram">Telegram</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="7">
+                        <h2>7-savol: Oylik DAROMAD maqsadindingiz? ($ da)</h2>
+                        <div class="input-group">
+                            <input type="number" id="monthly-goal" placeholder="Masalan: 10000">
+                            <button class="btn btn-primary next-step">Keyingisi</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="8">
+                        <h2>8-savol: O'rtacha chek qancha? ($ da)</h2>
+                        <div class="input-group">
+                            <input type="number" id="avg-check" placeholder="Masalan: 60">
+                            <button class="btn btn-primary next-step">Keyingisi</button>
+                        </div>
+                    </div>
+                    <div class="step" data-step="9">
+                        <h2>9-savol: Sotuv konversiyasi necha foiz?</h2>
+                        <div class="input-group">
+                            <input type="number" id="conversion-rate" placeholder="Masalan: 30">
+                            <button class="btn btn-primary finish-audit">Tahlilni Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-navigation">
+                    <button id="prev-step-btn" class="btn btn-secondary hidden">
+                        <i data-lucide="chevron-left"></i> Orqaga
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Results Section (Modal Overlay) -->
+        <section id="results-screen" class="screen modal-style">
+            <div class="results-container-modal glass">
+                <div class="window-titlebar">
+                    <div class="window-title">DollarGreenAudit - Tahlil Natijalari</div>
+                </div>
+                <div class="results-header">
+                    <h2 class="gradient-text">Audit Natijalari</h2>
+                    <p id="audit-date"></p>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card glass">
+                        <div class="card-icon"><i data-lucide="activity"></i></div>
+                        <h3>🏥 Biznes holati</h3>
+                        <div class="result-details">
+                            <div class="detail-item"><span>📂 CRM:</span><span id="res-crm"></span></div>
+                            <div class="detail-item"><span>👥 Sotuv:</span><span id="res-sales"></span></div>
+                            <div class="detail-item"><span>📱 Social:</span><span id="res-social"></span></div>
+                            <div class="risk-level"><span>⚠️ Xavf:</span><span id="res-risk" class="badge"></span></div>
+                        </div>
+                    </div>
+                    <div class="result-card glass">
+                        <div class="card-icon"><i data-lucide="target"></i></div>
+                        <h3>🎯 Maqsad</h3>
+                        <div class="result-details">
+                            <div class="detail-item"><span>Daromad:</span><strong id="res-goal"></strong></div>
+                            <div class="detail-item"><span>Chek:</span><strong id="res-avg-check"></strong></div>
+                            <div class="detail-item highlights"><span>Mijozlar:</span><strong id="res-customers"></strong></div>
+                        </div>
+                    </div>
+                    <div class="result-card glass">
+                        <div class="card-icon"><i data-lucide="filter"></i></div>
+                        <h3>📈 Funnel</h3>
+                        <div class="result-details">
+                            <div class="detail-item"><span>Konversiya:</span><strong id="res-conv"></strong></div>
+                            <div class="detail-item highlights"><span>Lidlar:</span><strong id="res-leads"></strong></div>
+                        </div>
+                    </div>
+                    <div class="result-card glass highlighted">
+                        <div class="card-icon"><i data-lucide="gem"></i></div>
+                        <h3>💎 Byudjet</h3>
+                        <div class="result-details">
+                            <div class="detail-item"><span>Platforma:</span><strong id="res-platform"></strong></div>
+                            <div class="budget-options">
+                                <div class="budget-box"><span>Min:</span><h4 id="res-min-budget"></h4></div>
+                                <div class="budget-box"><span>Opt:</span><h4 id="res-opt-budget"></h4></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="additional-info">
+                    <div class="info-block warning glass">
+                        <h4><i data-lucide="alert-triangle"></i> Ogohlantirishlar</h4>
+                        <ul id="res-warnings"></ul>
+                        <p class="penalty-text">Byudjet <span id="res-penalty"></span> ga qimmatroq bo'lishi mumkin.</p>
+                    </div>
+                    <div class="info-block recommendations glass">
+                        <h4><i data-lucide="check-circle"></i> Tavsiyalar</h4>
+                        <ul id="res-recommendations"></ul>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="action-btn-circle" id="restart-audit-btn" data-label="Qayta tahlil">
+                        <i data-lucide="refresh-cw"></i>
+                    </button>
+                    <button class="action-btn-circle" id="download-pdf-btn" data-label="PDF Yuklash">
+                        <i data-lucide="file-text"></i>
+                    </button>
+                    <button class="action-btn-circle" id="send-telegram-btn" data-label="Telegram">
+                        <i data-lucide="send"></i>
+                    </button>
+                    <button class="action-btn-circle" id="go-home-btn" data-label="Bosh sahifa">
+                        <i data-lucide="home"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 DollarGreenAudit. Barcha huquqlar himoyalangan.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
